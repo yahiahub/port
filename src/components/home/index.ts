@@ -1,0 +1,6 @@
+export { HeroSection } from "./hero-section"
+export { AboutSection } from "./about-section"
+export { ServicesSection } from "./services-section"
+export { PortfolioSection } from "./portfolio-section"
+export { BlogSection } from "./blog-section"
+export { ContactSection } from "./contact-section"
